@@ -232,7 +232,7 @@ public class MetodosTermo {
                 System.out.println();
                 imprimirQuadradinhos(cores, letrasDigitadas, dicas, palavraSecreta, linhaChute);
                 limparAbaixo();
-                TocarSom.tocarSom("GTAGanhou.wav", false);
+                TocarSom.tocarSom("TCADandaraVitoriaTermo/GTAGanhou.wav", false);
 
                 mudarCor(AMARELO_GTA);
 
@@ -260,7 +260,7 @@ public class MetodosTermo {
         System.out.println();
         imprimirQuadradinhos(cores, letrasDigitadas, dicas, palavraSecreta, linhaChute);
         limparAbaixo();
-        TocarSom.tocarSom("GTAPerdeu.wav", false);
+        TocarSom.tocarSom("TCADandaraVitoriaTermo/GTAPerdeu.wav", false);
 
         mudarCor(VERMELHO);
 
@@ -337,7 +337,7 @@ public class MetodosTermo {
                 System.out.printf("║  Sequência atual:            %4d  ║%n", sequenciaVitorias);
                 System.out.printf("║  Melhor sequência:           %4d  ║%n", melhorSequencia);
                 System.out.println("╚════════════════════════════════════╝");
-                TocarSom.tocarSom("FEIN.wav", true);
+                TocarSom.tocarSom("TCADandaraVitoriaTermo/FEIN.wav", true);
                 return;
             }
         }
